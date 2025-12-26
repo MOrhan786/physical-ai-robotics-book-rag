@@ -1,0 +1,159 @@
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.chatHeader {
+  background-color: #3498db;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.chatHeader h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.chatHeader p {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.chatMessages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 400px;
+}
+
+.message {
+  max-width: 80%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  position: relative;
+}
+
+.userMessage {
+  align-self: flex-end;
+  background-color: #3498db;
+  color: white;
+}
+
+.botMessage {
+  align-self: flex-start;
+  background-color: #f1f2f6;
+  color: #2c3e50;
+}
+
+.messageText {
+  margin-bottom: 0.5rem;
+}
+
+.sources {
+  font-size: 0.8rem;
+  color: #7f8c8d;
+}
+
+.sources h4 {
+  margin: 0.5rem 0 0.25rem 0;
+  font-size: 0.85rem;
+}
+
+.sources ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.sourceItem {
+  margin-bottom: 0.25rem;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.typingIndicator {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.typingIndicator span {
+  width: 8px;
+  height: 8px;
+  background-color: #7f8c8d;
+  border-radius: 50%;
+  animation: typing 1s infinite;
+}
+
+.typingIndicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typingIndicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.chatForm {
+  display: flex;
+  padding: 1rem;
+  border-top: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+}
+
+.chatInput {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.chatInput:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.chatButton {
+  padding: 0.75rem 1.5rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.chatButton:hover {
+  background-color: #2980b9;
+}
+
+.chatButton:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}

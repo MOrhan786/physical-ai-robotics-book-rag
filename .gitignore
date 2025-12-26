@@ -1,0 +1,109 @@
+# Environment specific files
+.env
+.env.local
+.env.development
+.env.production
+
+# Backend sensitive files
+backend/.env
+backend/*.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.db-journal
+
+# Coverage directory used by tools like Istanbul
+coverage/
+*.lcov
+
+# Temporary folders
+tmp/
+temp/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js and Docusaurus
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# Docusaurus specific
+.docusaurus/
+.build/
+dist/
+.cache/
+.ssg-cache/
+docs/api/
+docs/markdown/
+
+# Website build artifacts
+website/node_modules/
+website/.docusaurus/
+website/build/
+website/.cache/
+website/.ssg-cache/
+website/docs/api/
+website/docs/markdown/
+
+# Build outputs
+build/
+dist/
+out/
